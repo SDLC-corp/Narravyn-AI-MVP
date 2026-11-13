@@ -1,0 +1,23 @@
+{
+  "name": "narravyn-mvp",
+  "version": "0.1.0",
+  "description": "Narravyn MVP by SDLC Corp: AI social listening and media intelligence with narrative detection, sentiment analysis, competitive intelligence, influencer tracking, an evidence-linked Intelligence Copilot, response management and reporting.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test",
+    "reset": "node -e \"require('fs').rmSync('data/db.json',{force:true})\""
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "optionalDependencies": {
+    "@anthropic-ai/sdk": "^1.8.0"
+  },
+  "keywords": ["social-listening", "media-monitoring", "media-intelligence", "sentiment-analysis", "narrative-intelligence", "competitive-intelligence", "influencer-analytics", "pr", "reputation-management", "sdlc-corp", "narravyn"],
+  "author": "SDLC Corp (https://sdlccorp.com)",
+  "homepage": "https://sdlccorp.com/products/narravyn/",
+  "license": "MIT"
+}
