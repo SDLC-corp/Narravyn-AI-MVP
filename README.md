@@ -15,7 +15,11 @@ Narravyn is an open-source **AI social listening**, **media monitoring** and **b
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-ff69b4)](#contributing)
 [![Claude AI](https://img.shields.io/badge/AI-Claude-d97757)](#ai-copilot-with-claude-optional)
 
-[Quick start](#quick-start) · [Features](#features) · [Demo walkthrough](#5-minute-guided-demo) · [REST API](#rest-api) · [Architecture](#architecture) · [FAQ](#faq) · [Product page](https://sdlccorp.com/products/narravyn/)
+[Quick start](#quick-start) · [Features](#features) · [Screenshots](#screenshots) · [Demo walkthrough](#5-minute-guided-demo) · [REST API](#rest-api) · [Architecture](#architecture) · [FAQ](#faq) · [Product page](https://sdlccorp.com/products/narravyn/)
+
+<br/>
+
+<img src="docs/images/overview.png" width="900" alt="Narravyn social listening dashboard showing mention volume, net sentiment, share of voice, top narratives and critical crisis alerts" />
 
 </div>
 
@@ -25,6 +29,7 @@ Narravyn is an open-source **AI social listening**, **media monitoring** and **b
 
 - [Why Narravyn?](#why-narravyn)
 - [Features](#features)
+- [Screenshots](#screenshots)
 - [Quick start](#quick-start)
 - [Configuration](#configuration)
 - [AI Copilot with Claude (optional)](#ai-copilot-with-claude-optional)
@@ -65,6 +70,53 @@ Narravyn answers those questions. It is also easy to run and inspect:
 | ✍️ **Response management & approvals** | Cases from alerts, mentions or narratives. Owners, teams, priorities and SLAs. AI-suggested, playbook-grounded reply drafts with per-channel limits. Approval chains set per priority, escalation, publishing and a full timeline |
 | 📊 **Reporting** | Live dashboards, an executive briefing, PR intelligence reports, a branded newsletter and a daily digest, all printable to PDF |
 | 🔐 **Governance & security** | Role-based access control (analyst, manager, executive, admin), segregation of duties, a full audit trail, an optional API key and rate limiting |
+
+## Screenshots
+
+### AI Intelligence Copilot: answers with evidence
+
+Ask in plain English. Every claim links to the source mentions (`M-xxxxx`), the time window and the people who amplified it.
+
+<img src="docs/images/copilot.png" alt="Narravyn AI Copilot explaining why negative sentiment rose, with the main driver, locations, amplifying journalists and cited source mentions" />
+
+### Narrative intelligence: see the stories behind the mentions
+
+<table>
+<tr>
+<td width="50%"><img src="docs/images/narratives.png" alt="Narrative intelligence view showing rising and steady narratives with 30-day sparklines, 72-hour momentum and net sentiment" /></td>
+<td width="50%"><img src="docs/images/narrative-outage.png" alt="Narrative drill-down for a network outage with timeline, approved response playbook, linked alerts and top amplifiers" /></td>
+</tr>
+<tr>
+<td align="center"><sub>Narratives ranked by 72-hour momentum</sub></td>
+<td align="center"><sub>Drill-down: timeline, playbook, alerts and amplifiers</sub></td>
+</tr>
+</table>
+
+### Competitive and influencer intelligence
+
+<table>
+<tr>
+<td width="50%"><img src="docs/images/competitors.png" alt="Competitive intelligence benchmark with share of voice, net sentiment, news coverage, reach and conversation volume by brand" /></td>
+<td width="50%"><img src="docs/images/influencers.png" alt="Influencer analytics table ranking journalists, creators and analysts by audience, engagement, stance and impact score" /></td>
+</tr>
+<tr>
+<td align="center"><sub>Share of voice and brand benchmark</sub></td>
+<td align="center"><sub>Influencers ranked by impact and stance</sub></td>
+</tr>
+</table>
+
+### Crisis alerts and response approval workflow
+
+<table>
+<tr>
+<td width="50%"><img src="docs/images/alerts.png" alt="Real-time crisis detection alerts for conversation spikes, influencer activity and competitive movement, each with open case and investigate actions" /></td>
+<td width="50%"><img src="docs/images/case-approval.png" alt="Response case with AI-drafted, playbook-grounded media statement, approval chain, linked conversations and activity timeline" /></td>
+</tr>
+<tr>
+<td align="center"><sub>Spike, sentiment, influencer and keyword alerts</sub></td>
+<td align="center"><sub>AI-drafted response going through approval</sub></td>
+</tr>
+</table>
 
 ## Quick start
 
